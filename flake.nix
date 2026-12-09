@@ -20,7 +20,7 @@
         }:
         import ./home-module.nix {
           pkgs = import nixpkgs {
-            system = pkgs.system;
+            system = pkgs.stdenv.hostPlatform.system;
             config.allowUnfree = true;
           };
           inherit lib config;

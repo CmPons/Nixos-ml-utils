@@ -7,7 +7,7 @@
 }:
 let
   cfg = config.mlUtils;
-  claude-desktop-pkg = claude-desktop.packages.${pkgs.system}.claude-desktop;
+  claude-desktop-pkg = claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop;
 in
 {
   options.mlUtils = {
